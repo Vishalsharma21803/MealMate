@@ -1,0 +1,31 @@
+# Node
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Uploads / temporary
+uploads/
+tmp/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build
+dist/
+build/
+
+# IDEs / OS
+.vscode/
+.DS_Store
+
+# Coverage
+coverage/
+
+# ESLint cache
+.eslintcache
+
+# Optional: local config
+.local
